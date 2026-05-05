@@ -1,0 +1,72 @@
+[
+    {
+        "title": "Senior Python Developer",
+        "company": "Payne, Roberts and Davis",
+        "location": "Stewartbury, AA",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/senior-python-developer-0.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    },
+    {
+        "title": "Software Engineer (Python)",
+        "company": "Garcia PLC",
+        "location": "Ericberg, AE",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/software-engineer-python-10.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    },
+    {
+        "title": "Python Programmer (Entry-Level)",
+        "company": "Moss, Duncan and Allen",
+        "location": "Port Sara, AE",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/python-programmer-entry-level-20.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    },
+    {
+        "title": "Python Programmer (Entry-Level)",
+        "company": "Cooper and Sons",
+        "location": "West Victor, AE",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/python-programmer-entry-level-30.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    },
+    {
+        "title": "Software Developer (Python)",
+        "company": "Adams-Brewer",
+        "location": "Brockburgh, AE",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/software-developer-python-40.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    },
+    {
+        "title": "Python Developer",
+        "company": "Rivera and Sons",
+        "location": "East Michaelfort, AA",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/python-developer-50.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    },
+    {
+        "title": "Back-End Web Developer (Python, Django)",
+        "company": "Stewart-Alexander",
+        "location": "South Kimberly, AA",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/back-end-web-developer-python-django-60.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    },
+    {
+        "title": "Back-End Web Developer (Python, Django)",
+        "company": "Jackson, Ali and Mckee",
+        "location": "New Elizabethside, AA",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/back-end-web-developer-python-django-70.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    },
+    {
+        "title": "Python Programmer (Entry-Level)",
+        "company": "Mathews Inc",
+        "location": "Robertborough, AP",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/python-programmer-entry-level-80.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    },
+    {
+        "title": "Software Developer (Python)",
+        "company": "Moreno-Rodriguez",
+        "location": "Martinezburgh, AE",
+        "apply": "https://realpython.github.io/fake-jobs/jobs/software-developer-python-90.html",
+        "scraped_at": "2026-05-05 00:56:28"
+    }
+]
